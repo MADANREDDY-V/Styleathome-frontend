@@ -1,0 +1,112 @@
+/* Full Screen Background */
+.landing {
+  height: 100vh;
+  background: linear-gradient(120deg, rgba(117, 188, 255, 0), #2b83b3);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  animation: fadeIn 1.2s ease-in;
+}
+
+/* Overlay for depth */
+.overlay {
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.15);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Content box */
+.content {
+  text-align: center;
+  max-width: 600px;
+  color: white;
+  padding: 40px;
+  animation: slideUp 1.2s ease-out;
+}
+
+/* Brand */
+.brand {
+  font-size: 3.5rem;
+  letter-spacing: 2px;
+  margin-bottom: 10px;
+}
+
+/* Tagline */
+.tagline {
+  font-size: 1.6rem;
+  color: #ffe6ec;
+  margin-bottom: 20px;
+}
+
+/* Description */
+.desc {
+  font-size: 1rem;
+  line-height: 1.7;
+  margin-bottom: 40px;
+}
+
+/* Buttons */
+.buttons {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+/* Common button style */
+.btn {
+  padding: 14px 32px;
+  border-radius: 30px;
+  font-size: 1rem;
+  text-decoration: none;
+  font-weight: bold;
+  transition: all 0.4s ease;
+}
+
+/* Primary button */
+.primary {
+  background: white;
+  color: #ff4f7b;
+}
+
+.primary:hover {
+  background: #ff4f7b;
+  color: white;
+  transform: scale(1.1);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+}
+
+/* Secondary button */
+.secondary {
+  border: 2px solid white;
+  color: white;
+}
+
+.secondary:hover {
+  background: white;
+  color: #ff4f7b;
+  transform: translateY(-5px);
+}
+
+/* Animations */
+@keyframes slideUp {
+  from {
+    opacity: 0;
+    transform: translateY(60px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}

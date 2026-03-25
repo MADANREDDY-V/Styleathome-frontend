@@ -1,0 +1,115 @@
+/* AdminDashboard.css */
+.admin-page {
+  max-width: 1200px;
+  margin: 100px auto 40px;
+  padding: 0 20px;
+  font-family: 'Inter', sans-serif;
+  min-height: 70vh;
+}
+
+.admin-header {
+  border-bottom: 2px solid #eaeaea;
+  padding-bottom: 20px;
+  margin-bottom: 30px;
+}
+
+.admin-header h1 {
+  font-size: 2.5rem;
+  font-weight: 800;
+  color: #111827;
+  margin: 0;
+}
+
+.admin-alert-success {
+  background-color: #d1fae5;
+  color: #065f46;
+  padding: 15px 20px;
+  border-radius: 8px;
+  font-weight: 600;
+  margin-bottom: 30px;
+  border-left: 5px solid #059669;
+}
+
+.admin-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 30px;
+}
+
+.admin-panel-card {
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.05);
+  border: 1px solid #eaeaea;
+  padding: 30px;
+  transition: transform 0.2s;
+}
+
+.admin-panel-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 30px rgba(0,0,0,0.08);
+}
+
+.admin-panel-card h2 {
+  font-size: 1.5rem;
+  color: #1f2937;
+  margin: 0 0 20px 0;
+  font-weight: 700;
+}
+
+.admin-btn {
+  background-color: #111827;
+  color: white;
+  padding: 12px 24px;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: 600;
+  border: none;
+  cursor: pointer;
+  transition: all 0.2s;
+  width: 100%;
+}
+
+.admin-btn:hover {
+  background-color: #374151;
+}
+
+.admin-hint {
+  color: #6b7280;
+  font-size: 0.9rem;
+  margin-top: 15px;
+  line-height: 1.5;
+}
+
+.status-indicator {
+  display: flex;
+  align-items: center;
+  font-weight: 600;
+  color: #059669;
+  font-size: 1.1rem;
+  background: #ecfdf5;
+  padding: 15px;
+  border-radius: 8px;
+}
+
+.status-dot {
+  width: 12px;
+  height: 12px;
+  background-color: #10b981;
+  border-radius: 50%;
+  margin-right: 12px;
+  box-shadow: 0 0 0 4px #a7f3d0;
+  animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+  0% {
+    box-shadow: 0 0 0 0 rgba(16, 185, 129, 0.4);
+  }
+  70% {
+    box-shadow: 0 0 0 10px rgba(16, 185, 129, 0);
+  }
+  100% {
+    box-shadow: 0 0 0 0 rgba(16, 185, 129, 0);
+  }
+}

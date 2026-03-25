@@ -1,0 +1,237 @@
+/* Signup Page Styles */
+.signup-page {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, rgba(234, 245, 255, 0.8), #ddefff);
+    padding: 20px;
+    margin-top: 72px;
+    /* Offset for header */
+}
+
+.signup-card {
+    width: 100%;
+    max-width: 440px;
+    background: #ffffff;
+    border-radius: 16px;
+    box-shadow: 0 16px 40px rgba(0, 0, 0, 0.08);
+    overflow: hidden;
+    position: relative;
+}
+
+/* Animations reused from Login essentially but standalone here */
+.fade-in-up {
+    animation: fadeInUp 0.6s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.transition-enter {
+    animation: fadeIn 0.4s ease forwards;
+}
+
+/* Signup Banner */
+.signup-banner {
+    background: linear-gradient(180deg, #ff3f6c, #f12e5c);
+    padding: 36px 32px;
+    color: white;
+    text-align: center;
+}
+
+.banner-content h2 {
+    margin: 0 0 8px 0;
+    font-size: 24px;
+    font-weight: 800;
+    letter-spacing: 0.5px;
+}
+
+.banner-content p {
+    margin: 0;
+    font-size: 14px;
+    opacity: 0.9;
+    line-height: 1.4;
+}
+
+/* Content wrapper */
+.signup-content {
+    padding: 40px 32px;
+}
+
+.signup-title {
+    font-size: 24px;
+    font-weight: 700;
+    color: #282c3f;
+    margin: 0 0 8px 0;
+}
+
+.signup-subtitle {
+    color: #535766;
+    font-size: 14px;
+    margin: 0 0 32px 0;
+}
+
+/* Input structures matching login floating labels */
+.input-group,
+.single-input {
+    display: flex;
+    align-items: stretch;
+    border: 1px solid #d4d5d9;
+    border-radius: 8px;
+    margin-bottom: 24px;
+    position: relative;
+    background: #fff;
+    transition: border-color 0.2s ease;
+}
+
+.single-input {
+    width: 100%;
+}
+
+.input-group:focus-within,
+.single-input:focus-within {
+    border-color: #ff3f6c;
+}
+
+/* ...rest of floating inputs reused... */
+.country-code {
+    padding: 16px 12px;
+    font-weight: 600;
+    color: #282c3f;
+    border-right: 1px solid #d4d5d9;
+    background: #f9f9f9;
+    border-radius: 8px 0 0 8px;
+}
+
+.floating-label-container {
+    position: relative;
+    flex: 1;
+}
+
+.floating-input {
+    width: 100%;
+    height: 100%;
+    border: none;
+    background: transparent;
+    padding: 18px 16px 8px;
+    font-size: 16px;
+    font-weight: 500;
+    color: #282c3f;
+    outline: none;
+    border-radius: 8px;
+}
+
+.floating-label {
+    position: absolute;
+    left: 16px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #7e818c;
+    font-size: 14px;
+    pointer-events: none;
+    transition: 0.2s ease all;
+}
+
+.floating-input:focus~.floating-label,
+.floating-input:not(:placeholder-shown)~.floating-label {
+    top: 10px;
+    font-size: 11px;
+    font-weight: 600;
+    color: #ff3f6c;
+}
+
+/* Action Button */
+.btn-primary-action {
+    width: 100%;
+    padding: 16px;
+    font-size: 15px;
+    font-weight: 700;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    letter-spacing: 0.5px;
+    margin-top: 16px;
+}
+
+.btn-primary-action.active {
+    background-color: #ff3f6c;
+    color: white;
+    box-shadow: 0 4px 12px rgba(255, 63, 108, 0.3);
+}
+
+.btn-primary-action.active:hover {
+    background-color: #f12e5c;
+    transform: translateY(-1px);
+}
+
+.btn-primary-action.disabled {
+    background-color: #eaeaec;
+    color: #aeb0b7;
+    cursor: not-allowed;
+}
+
+/* Footer Link */
+.auth-footer {
+    text-align: center;
+    margin-top: 24px;
+    font-size: 14px;
+    color: #535766;
+}
+
+.auth-footer a {
+    color: #ff3f6c;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+/* Gender Selection Buttons */
+.gender-selection {
+    margin-bottom: 24px;
+    margin-top: 8px;
+}
+
+.gender-label {
+    display: block;
+    font-size: 12px;
+    font-weight: 600;
+    color: #7e818c;
+    margin-bottom: 8px;
+}
+
+.gender-options {
+    display: flex;
+    gap: 16px;
+}
+
+.gender-btn {
+    flex: 1;
+    padding: 14px 16px;
+    border: 1px solid #d4d5d9;
+    background: transparent;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 600;
+    color: #282c3f;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.gender-btn.selected {
+    border-color: #ff3f6c;
+    background-color: rgba(255, 63, 108, 0.05);
+    color: #ff3f6c;
+}
+
+/* Mobile specific styling to match login */
+@media (max-width: 480px) {
+    .signup-page {
+        padding: 0;
+        align-items: flex-start;
+        background: #ffffff;
+    }
+
+    .signup-card {
+        border-radius: 0;
+        box-shadow: none;
+        min-height: calc(100vh - 72px);
+    }
+}
